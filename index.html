@@ -1,0 +1,877 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- SEO Básico -->
+    <meta name="description"
+        content="Automatización inteligente para hogares. Controla iluminación, seguridad y clima desde tu móvil. Saidex 4.0">
+    <meta name="keywords"
+        content="domótica, automatización, hogar inteligente, smart home, control de clima, seguridad inteligente">
+    <meta name="author" content="Saidex 4.0">
+
+    <!-- Open Graph (Redes Sociales) -->
+    <meta property="og:title" content="Saidex 4.0 - Domótica y Automatización">
+    <meta property="og:description"
+        content="Automatización inteligente para hogares. Transforma tu casa en un ecosistema inteligente.">
+    <meta property="og:image"
+        content="images/dashboard_domotico.png">
+    <meta property="og:url" content="https://www.saidex40.corp">
+    <meta property="og:type" content="website">
+
+    <title>Saidex 4.0 - Domótica & Automatización</title>
+
+    <!-- Google Analytics (Mock) & Meta Pixel (Mock) -->
+    <script>
+        // Fake Google Analytics
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-XXXXXXXXXX');
+
+        // Fake Meta Pixel Code
+        !function (f, b, e, v, n, t, s) {
+            if (f.fbq) return; n = f.fbq = function () {
+                n.callMethod ?
+                n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+            }; if (!f._fbq) f._fbq = n;
+            n.push = n; n.loaded = !0; n.version = '2.0'; n.queue = []; t = b.createElement(e); t.async = !0;
+            t.src = v; s = b.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t, s)
+        }(window,
+            document, 'script', 'https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', '123456789012345');
+        fbq('track', 'PageView');
+    </script>
+
+    <!-- Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&family=Roboto:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+    <!-- Icons FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- AOS Animate On Scroll -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/v2-overrides.css">
+
+</head>
+
+<body>
+
+    <!-- Navegación Inteligente -->
+    <header id="navbar">
+        <a href="#" class="logo">
+            <img class="logo-mark" src="images/logo.png" alt="Saidex 4.0 Logo" style="width: 45px; height: 45px; object-fit: contain;">
+            <div class="logo-text-content">
+                <div class="logo-title">SAIDEX <span class="text-verde">4.0</span></div>
+                <div class="logo-subtitle">Domótica & Automatización Inteligente</div>
+                <div class="logo-slogan">Transformamos tu hogar en un ecosistema inteligente.</div>
+            </div>
+        </a>
+        <div class="menu-toggle" id="menu-toggle">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+        <nav>
+            <ul id="nav-menu">
+                <li><a href="index.html#inicio"><i class="fa-solid fa-house"></i> Inicio</a></li>
+                <li><a href="index.html#soluciones"><i class="fa-solid fa-gear"></i> Sistemas</a></li>
+                <li><a href="tienda.html"><i class="fa-solid fa-cart-shopping"></i> Tienda</a></li>
+                <li><a href="index.html#proyectos"><i class="fa-solid fa-folder-open"></i> Proyectos</a></li>
+                <li><a href="index.html#integraciones"><i class="fa-solid fa-link"></i> Integraciones</a></li>
+                <li><a href="index.html#blog"><i class="fa-brands fa-blogger-b"></i> Blog</a></li>
+                <li><a href="index.html#contacto"><i class="fa-solid fa-headset"></i> Contacto</a></li>
+            </ul>
+        </nav>
+        <a href="index.html#agenda" class="btn-cta-nav">Cotizar</a>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div id="particles-js"></div>
+        <div class="hero-content" data-aos="fade-up" data-aos-duration="1200">
+            <div class="hero-badge" data-aos="fade-down" data-aos-delay="300">
+                <i class="fa-solid fa-bolt"></i> Sistema Inteligente de Alta Precisión
+            </div>
+            <h1 data-aos="fade-up" data-aos-delay="500">
+                Ingeniería Inteligente <br> para <span class="text-verde text-glow">Tu Hogar.</span>
+            </h1>
+            <p data-aos="fade-up" data-aos-delay="700">
+                Generamos la transición del hogar pasivo al ecosistema inteligente.
+                Control total, seguridad absoluta y confort automatizado desde la
+                palma de tu mano.
+            </p>
+            <div class="hero-buttons" data-aos="fade-up" data-aos-delay="900">
+                <a href="#contacto" class="btn-primary">Cotizar Proyecto</a>
+                <a href="#soluciones" class="btn-outline">Explorar Sistemas</a>
+                <a href="#simulador" class="btn-outline" style="border-color: rgba(255,255,255,0.2); color: #fff;"><i
+                        class="fa-solid fa-play"></i> Ver Demo</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brands / Logos Showcase -->
+    <section class="brands-showcase" data-aos="fade-up">
+        <div class="brands-track">
+            <!-- Logos repetidos para efecto infinito -->
+            <img src="images/control4.svg" alt="Control4">
+            <img src="images/crestron.svg" alt="Crestron">
+            <img src="images/lutron.svg" alt="Lutron">
+            <img src="images/knx.svg" alt="KNX">
+            <img src="images/sonos.svg" alt="Sonos">
+
+            <img src="images/control4.svg" alt="Control4">
+            <img src="images/crestron.svg" alt="Crestron">
+            <img src="images/lutron.svg" alt="Lutron">
+            <img src="images/knx.svg" alt="KNX">
+            <img src="images/sonos.svg" alt="Sonos">
+        </div>
+    </section>
+
+    <!-- Simulador Interactivo Smart Home -->
+    <section class="simulator-section" id="simulador">
+        <div class="section-header" data-aos="fade-up">
+            <span class="kicker">Experiencia Inmersiva</span>
+            <h2>Simulador <span class="text-verde">Smart Home</span></h2>
+            <p>Prueba la magia de la automatización en tiempo real interactuando con este panel.</p>
+        </div>
+
+        <div class="simulator-container glass" data-aos="zoom-in">
+            <div class="sim-display" id="sim-display">
+                <!-- Imagen de fondo base base -->
+                <img src="images/smart_living_room.png"
+                    class="sim-bg-img" alt="Sala Smart" loading="lazy">
+
+                <!-- Efectos de capas CSS -->
+                <div class="sim-layer layer-darkness" id="sim-darkness"></div>
+                <div class="sim-layer layer-lights" id="sim-lights"></div>
+
+                <div class="sim-module music-module" id="sim-music">
+                    <i class="fa-solid fa-compact-disc spin-icon"></i>
+                    <div class="eq-bars"><span></span><span></span><span></span><span></span></div>
+                    <div class="song-info">Sonos - Reproduciendo</div>
+                </div>
+
+                <div class="sim-module temp-module" id="sim-temp">
+                    <i class="fa-solid fa-temperature-half text-verde"></i>
+                    <span id="sim-temp-display">22°C</span>
+                    <small>Optimo</small>
+                </div>
+
+                <div class="sim-module security-module" id="sim-security">
+                    <i class="fa-solid fa-shield-halved text-verde"></i>
+                    <span>SISTEMA ARMADO</span>
+                </div>
+            </div>
+
+            <div class="sim-controls">
+                <button class="sim-btn" onclick="toggleSim('lights')" id="btn-lights">
+                    <i class="fa-solid fa-lightbulb"></i> Iluminación
+                </button>
+                <button class="sim-btn" onclick="toggleSim('music')" id="btn-music">
+                    <i class="fa-solid fa-music"></i> Audio Multiroom
+                </button>
+                <button class="sim-btn" onclick="toggleSim('temp')" id="btn-temp">
+                    <i class="fa-solid fa-temperature-arrow-up"></i> Climatización
+                </button>
+                <button class="sim-btn" onclick="toggleSim('security')" id="btn-security">
+                    <i class="fa-solid fa-lock"></i> Seguridad Activa
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Wrapper para el Fondo Blueprint Tecnológico -->
+    <div class="tech-blueprint-wrapper">
+
+    <!-- UI/UX Features: ADN Corporativo -->
+    <section class="features" id="adn">
+        <div class="section-header" data-aos="fade-up">
+            <span class="kicker">Pilares Corporativos</span>
+            <h2>Estructura del Ecosistema <span class="text-verde">Inteligente</span></h2>
+            <p>La Cuarta Revolución Industrial aplicada a la infraestructura residencial. Descartamos sistemas obsoletos
+                para integrar tecnología de última generación que garantiza un funcionamiento ininterrumpido.</p>
+        </div>
+
+        <div class="grid-features">
+            <!-- Pila 1 -->
+            <div class="feature-card glass" data-aos="fade-up" data-aos-delay="100">
+                <div class="feature-icon-wrap">
+                    <i class="fa-solid fa-shield-virus feature-icon"></i>
+                </div>
+                <h3>Ciberseguridad y Perímetro</h3>
+                <p>Implementamos protocolos de encriptación de grado militar. Desde cerraduras biométricas hasta
+                    monitoreo activo, la privacidad del usuario y la protección son innegociables.</p>
+            </div>
+
+            <!-- Pila 2 -->
+            <div class="feature-card glass" data-aos="fade-up" data-aos-delay="300">
+                <div class="feature-icon-wrap">
+                    <i class="fa-solid fa-temperature-arrow-up feature-icon"></i>
+                </div>
+                <h3>Climatización Térmica Adaptativa</h3>
+                <p>Nuestros sistemas aprenden de tu rutina diaria y responden a cambios climáticos optimizando la
+                    calefacción autónomamente, logrando un ahorro energético comprobable.</p>
+            </div>
+
+            <!-- Pila 3 -->
+            <div class="feature-card glass" data-aos="fade-up" data-aos-delay="500">
+                <div class="feature-icon-wrap">
+                    <i class="fa-solid fa-network-wired feature-icon"></i>
+                </div>
+                <h3>Escalabilidad Future-Proof</h3>
+                <p>Ecosistemas de arquitectura abierta (IoT). Comienza con un módulo de iluminación y expándelo a
+                    control integral mañana, sin sufrir problemas de incompatibilidad tecnológica.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Soluciones Inteligentes -->
+    <section class="solutions" id="soluciones">
+        <div class="section-header" data-aos="fade-up">
+            <span class="kicker">Nuestros Sistemas</span>
+            <h2>Soluciones <span class="text-verde">Inteligentes</span></h2>
+            <p>Automatizamos cada aspecto de tu hogar para crear un entorno verdaderamente reactivo y personalizado.</p>
+        </div>
+
+        <div class="solutions-grid">
+            <div class="solution-item glass" data-aos="zoom-in" data-aos-delay="100">
+                <i class="fa-solid fa-lightbulb text-verde"></i>
+                <h4>Iluminación Inteligente</h4>
+                <p>Escenas lumínicas automáticas según la hora del día o estado de ánimo.</p>
+            </div>
+            <div class="solution-item glass" data-aos="zoom-in" data-aos-delay="200">
+                <i class="fa-solid fa-shield-halved text-verde"></i>
+                <h4>Seguridad y Cámaras</h4>
+                <p>Vigilancia en tiempo real 4K, cerraduras biométricas y alarmas preventivas.</p>
+            </div>
+            <div class="solution-item glass" data-aos="zoom-in" data-aos-delay="300">
+                <i class="fa-solid fa-temperature-half text-verde"></i>
+                <h4>Control Climático</h4>
+                <p>Termostatos inteligentes que optimizan el confort y reducen el consumo.</p>
+            </div>
+            <div class="solution-item glass" data-aos="zoom-in" data-aos-delay="400">
+                <i class="fa-solid fa-music text-verde"></i>
+                <h4>Audio Multiroom</h4>
+                <p>Sistemas de sonido Hi-Fi invisibles sincronizados en todas las zonas.</p>
+            </div>
+            <div class="solution-item glass" data-aos="zoom-in" data-aos-delay="500">
+                <i class="fa-solid fa-person-shelter text-verde"></i>
+                <h4>Cortinas Automáticas</h4>
+                <p>Aprovechamiento de la luz natural con motores ultrasilenciosos.</p>
+            </div>
+            <div class="solution-item glass" data-aos="zoom-in" data-aos-delay="600">
+                <i class="fa-solid fa-wifi text-verde"></i>
+                <h4>Redes y Wi-Fi 6</h4>
+                <p>Infraestructura de red robusta sin zonas muertas para soporte IoT.</p>
+            </div>
+        </div>
+    </section>
+
+    </div>
+    <!-- Fin Wrapper -->
+
+    <!-- Tienda Smart Home -->
+    <section class="store-section" id="tienda">
+        <div class="section-header" data-aos="fade-up">
+            <span class="kicker">E-Commerce Integrado</span>
+            <h2>Tienda <span class="text-verde">Smart Home</span></h2>
+            <p>Adquiere los mejores dispositivos de grado profesional compatibles con tu ecosistema.</p>
+        </div>
+
+        <div class="product-filters" data-aos="fade-up">
+            <button class="filter-btn active" data-filter="all">Todos</button>
+            <button class="filter-btn" data-filter="iluminacion">Iluminación</button>
+            <button class="filter-btn" data-filter="seguridad">Seguridad</button>
+            <button class="filter-btn" data-filter="control">Controladores</button>
+        </div>
+
+        <div class="products-grid">
+            <!-- Producto 1 -->
+            <div class="product-card glass category-iluminacion" data-aos="fade-up" data-aos-delay="100">
+                <div class="product-img">
+                    <img src="images/smart_switch_wifi.png"
+                        alt="Interruptor Inteligente" loading="lazy">
+                </div>
+                <div class="product-info">
+                    <span class="product-cat">Iluminación</span>
+                    <h4>Interruptor Táctil Wi-Fi</h4>
+                    <p>Control por voz y app. Panel de cristal templado anti-rayaduras.</p>
+                    <div class="product-meta">
+                        <span class="price">$45.00</span>
+                        <div class="compatibility"><i class="fa-brands fa-amazon"></i> <i
+                                class="fa-brands fa-google"></i></div>
+                    </div>
+                    <button class="btn-primary w-100 add-to-cart" data-id="p1" data-name="Interruptor Táctil Wi-Fi"
+                        data-price="45.00">Agregar al Carrito</button>
+                </div>
+            </div>
+
+            <!-- Producto 2 -->
+            <div class="product-card glass category-seguridad" data-aos="fade-up" data-aos-delay="200">
+                <div class="product-img">
+                    <img src="images/smart_camera_4k.png"
+                        alt="Cámara IP 360" loading="lazy">
+                </div>
+                <div class="product-info">
+                    <span class="product-cat">Seguridad</span>
+                    <h4>Cámara IP Robotizada 4K</h4>
+                    <p>Visión nocturna a color estelar, detección IA y tracking automático.</p>
+                    <div class="product-meta">
+                        <span class="price">$120.00</span>
+                        <div class="compatibility"><i class="fa-brands fa-amazon"></i> <i
+                                class="fa-brands fa-apple"></i></div>
+                    </div>
+                    <button class="btn-primary w-100 add-to-cart" data-id="p2" data-name="Cámara IP Robotizada 4K"
+                        data-price="120.00">Agregar al Carrito</button>
+                </div>
+            </div>
+
+            <!-- Producto 3 -->
+            <div class="product-card glass category-control" data-aos="fade-up" data-aos-delay="300">
+                <div class="product-img">
+                    <img src="images/smart_hub_zigbee.png"
+                        alt="Hub Domótico" loading="lazy">
+                </div>
+                <div class="product-info">
+                    <span class="product-cat">Controladores</span>
+                    <h4>Hub Central Zigbee 3.0</h4>
+                    <p>El cerebro de tu casa ultrarrápido. Soporta integración local de hasta 128 dispositivos.</p>
+                    <div class="product-meta">
+                        <span class="price">$85.00</span>
+                        <div class="compatibility"><i class="fa-solid fa-house-signal"></i></div>
+                    </div>
+                    <button class="btn-primary w-100 add-to-cart" data-id="p3" data-name="Hub Central Zigbee 3.0"
+                        data-price="85.00">Agregar al Carrito</button>
+                </div>
+            </div>
+
+            <!-- Producto 4 -->
+            <div class="product-card glass category-seguridad" data-aos="fade-up" data-aos-delay="400">
+                <div class="product-img">
+                    <img src="images/smart_lock_biometric.png"
+                        alt="Cerradura Smart" loading="lazy">
+                </div>
+                <div class="product-info">
+                    <span class="product-cat">Seguridad</span>
+                    <h4>Cerradura Biométrica Pro</h4>
+                    <p>Huella dactilar, PIN, App móvil y llave física de respaldo indetectable.</p>
+                    <div class="product-meta">
+                        <span class="price">$250.00</span>
+                        <div class="compatibility"><i class="fa-brands fa-google"></i></div>
+                    </div>
+                    <button class="btn-primary w-100 add-to-cart" data-id="p4" data-name="Cerradura Biométrica Pro"
+                        data-price="250.00">Agregar al Carrito</button>
+                </div>
+            </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 50px;" data-aos="fade-up">
+            <a href="tienda.html" class="btn-primary" target="_blank"
+                style="padding: 15px 40px; font-size: 1.1rem; box-shadow: 0 0 20px rgba(0, 255, 136, 0.3);">
+                Ver Tienda Completa <i class="fa-solid fa-arrow-right" style="margin-left:8px;"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- Kits Inteligentes -->
+    <section class="kits-section" id="kits">
+        <div class="section-header" data-aos="fade-up">
+            <span class="kicker">Combos Recomendados</span>
+            <h2>Kits <span class="text-verde">Inteligentes</span></h2>
+            <p>Empieza tu transformación digital de forma simple, empaquetada y ágil.</p>
+        </div>
+
+        <div class="kits-container">
+            <div class="kit-card glass" data-aos="fade-right">
+                <div class="kit-header">
+                    <h3>Kit Básico Domótica</h3>
+                    <div class="kit-price">$190.00</div>
+                </div>
+                <ul class="kit-contents">
+                    <li><i class="fa-solid fa-check text-verde"></i> 2 x Interruptores Táctiles Wi-Fi</li>
+                    <li><i class="fa-solid fa-check text-verde"></i> 1 x Asistente de Voz Compatible</li>
+                    <li><i class="fa-solid fa-check text-verde"></i> 1 x Foco Inteligente RGB</li>
+                    <li><i class="fa-solid fa-check text-verde"></i> Hardware de instalación simple</li>
+                </ul>
+                <button class="btn-outline w-100 add-to-cart"
+                    style="border-color:var(--verde-laser); color:var(--verde-laser);" data-id="k1"
+                    data-name="Kit Básico Domótica" data-price="190.00">
+                    Añadir Kit Básico
+                </button>
+            </div>
+
+            <div class="kit-card highlighted" data-aos="fade-left">
+                <div class="badge-pop">Más Popular</div>
+                <div class="kit-header">
+                    <h3>Kit Seguridad Total 360</h3>
+                    <div class="kit-price">$450.00</div>
+                </div>
+                <ul class="kit-contents">
+                    <li><i class="fa-solid fa-check text-verde"></i> 2 x Cámaras IP 4K Exteriores</li>
+                    <li><i class="fa-solid fa-check text-verde"></i> 1 x Cerradura Biométrica Avanzada</li>
+                    <li><i class="fa-solid fa-check text-verde"></i> 3 x Sensores de Puerta/Ventana</li>
+                    <li><i class="fa-solid fa-check text-verde"></i> Integración a Nube Privada Segura</li>
+                </ul>
+                <button class="btn-primary w-100 add-to-cart" data-id="k2" data-name="Kit Seguridad Total 360"
+                    data-price="450.00">
+                    Añadir Kit Seguridad
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ingeniería Consultiva y Autoridad -->
+    <section class="authority" id="ingenieria">
+        <div class="authority-image" data-aos="fade-right">
+            <div class="image-wrapper">
+                <img src="images/dashboard_domotico.png"
+                    alt="Dashboard Domótico Avanzado Saidex 4.0" loading="lazy">
+            </div>
+            <!-- Elemento Flotante -->
+            <div class="floating-badge glass">
+                <div class="numb">99.9%</div>
+                <div class="text">Uptime Garantizado</div>
+            </div>
+        </div>
+        <div class="authority-text" data-aos="fade-left">
+            <span class="kicker">Metodología de Implementación</span>
+            <h2>Ingeniería <span class="text-verde">Consultiva</span></h2>
+            <p>
+                En el sector de la domótica, <strong>no somos vendedores de dispositivos; somos ingenieros
+                    integradores.</strong> Ejecutamos arquitecturas precisas sin invadir la estética de tus espacios.
+            </p>
+            <ul class="auth-list">
+                <li>
+                    <i class="fa-solid fa-bezier-curve"></i>
+                    <div>
+                        <strong>Diagnóstico y Levantamiento de Planos</strong>
+                        <p>Analizamos interferencias, estructura y necesidades térmicas antes de proponer líneas de
+                            código. Planeación milimétrica para evitar obras innecesarias.</p>
+                    </div>
+                </li>
+                <li>
+                    <i class="fa-solid fa-server"></i>
+                    <div>
+                        <strong>Integración Centralizada</strong>
+                        <p>Eliminamos la fricción de requerir 10 aplicaciones distintas. Unificamos acústica,
+                            iluminación, clima y videovigilancia en un solo nodo central ultra rápido.</p>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Cómo Funciona (Proceso) -->
+    <section class="process-section" id="proceso">
+        <div class="section-header" data-aos="fade-up">
+            <span class="kicker">Metodología 4.0</span>
+            <h2>Cómo <span class="text-verde">Funciona</span></h2>
+            <p>Nuestro proceso de integración paso a paso garantiza una entrega perfecta.</p>
+        </div>
+        <div class="process-steps">
+            <div class="step-item" data-aos="fade-up" data-aos-delay="100">
+                <div class="step-number glass">1</div>
+                <h4>Diagnóstico</h4>
+                <p>Opcionalmente evaluamos planos y hogar.</p>
+            </div>
+            <div class="step-item" data-aos="fade-up" data-aos-delay="200">
+                <div class="step-number glass">2</div>
+                <h4>Diseño del Sistema</h4>
+                <p>Arquitectura de red y domótica ideal.</p>
+            </div>
+            <div class="step-item" data-aos="fade-up" data-aos-delay="300">
+                <div class="step-number glass">3</div>
+                <h4>Instalación</h4>
+                <p>Despliegue ágil, estético y profesional.</p>
+            </div>
+            <div class="step-item" data-aos="fade-up" data-aos-delay="400">
+                <div class="step-number glass">4</div>
+                <h4>Configuración</h4>
+                <p>Programación de escenas y rutinas.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Integraciones Nativas -->
+    <section class="integrations-section" id="integraciones">
+        <div class="section-header" data-aos="fade-up">
+            <span class="kicker">Compatibilidad Universal</span>
+            <h2>Integraciones <span class="text-verde">Reconocidas</span></h2>
+            <p>Habla con tu hogar a través de los ecosistemas más robustos del mercado.</p>
+        </div>
+        <div class="integrations-grid">
+            <div class="integration-card glass" data-aos="zoom-in" data-aos-delay="100">
+                <i class="fa-brands fa-amazon text-verde"></i>
+                <h4>Alexa</h4>
+            </div>
+            <div class="integration-card glass" data-aos="zoom-in" data-aos-delay="200">
+                <i class="fa-brands fa-google text-verde"></i>
+                <h4>Google Home</h4>
+            </div>
+            <div class="integration-card glass" data-aos="zoom-in" data-aos-delay="300">
+                <i class="fa-brands fa-apple text-verde"></i>
+                <h4>Apple HomeKit</h4>
+            </div>
+            <div class="integration-card glass" data-aos="zoom-in" data-aos-delay="400">
+                <i class="fa-solid fa-house-signal text-verde"></i>
+                <h4>SmartThings</h4>
+            </div>
+            <div class="integration-card glass" data-aos="zoom-in" data-aos-delay="500">
+                <i class="fa-solid fa-microchip text-verde"></i>
+                <h4>Home Assistant</h4>
+            </div>
+        </div>
+    </section>
+
+    <!-- Estadísticas / Contadores -->
+    <section class="stats-section">
+        <div class="stat-item" data-aos="fade-up" data-aos-delay="100">
+            <div class="stat-numb" data-target="500">0</div>
+            <div class="stat-text">Proyectos Entregados</div>
+        </div>
+        <div class="stat-item" data-aos="fade-up" data-aos-delay="200">
+            <div class="stat-numb" data-target="15">0</div>
+            <div class="stat-text">Años de Ingeniería</div>
+        </div>
+        <div class="stat-item" data-aos="fade-up" data-aos-delay="300">
+            <div class="stat-numb" data-target="1500">0</div>
+            <div class="stat-text">Sistemas Activos</div>
+        </div>
+        <div class="stat-item" data-aos="fade-up" data-aos-delay="400">
+            <div class="stat-numb" data-target="100">0</div><span>%</span>
+            <div class="stat-text">Clientes Satisfechos</div>
+        </div>
+    </section>
+
+    <!-- Proyectos Destacados -->
+    <section class="projects-section" id="proyectos">
+        <div class="section-header" data-aos="fade-up">
+            <span class="kicker">Casos de Éxito</span>
+            <h2>Proyectos <span class="text-verde">Destacados</span></h2>
+            <p>Explora nuestras implementaciones residenciales y corporativas más recientes.</p>
+        </div>
+
+        <div class="projects-grid">
+            <div class="project-card" data-aos="zoom-in" data-aos-delay="100">
+                <img src="images/villa_smart_luminous.png"
+                    alt="Proyecto Residencial" loading="lazy">
+                <div class="project-info">
+                    <h4>Villa Smart Luminous</h4>
+                    <p>Integración total Control4 + KNX</p>
+                </div>
+            </div>
+            <div class="project-card" data-aos="zoom-in" data-aos-delay="200">
+                <img src="images/home_theater.png"
+                    alt="Cine en Casa" loading="lazy">
+                <div class="project-info">
+                    <h4>Home Theater Atmos</h4>
+                    <p>Acústica inmersiva y automatización de iluminación</p>
+                </div>
+            </div>
+            <div class="project-card" data-aos="zoom-in" data-aos-delay="300">
+                <img src="images/penthouse_minimalista.png"
+                    alt="Departamento Moderno" loading="lazy">
+                <div class="project-info">
+                    <h4>Penthouse Minimalista</h4>
+                    <p>Control climático invisible y cortinas motorizadas</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonios -->
+    <section class="testimonials" data-aos="fade-up">
+        <div class="section-header">
+            <i class="fa-solid fa-quote-left text-verde" style="font-size: 3rem; margin-bottom: 20px;"></i>
+            <h2>Lo que dicen <span class="text-verde">nuestros clientes</span></h2>
+        </div>
+        <div class="testimonial-card glass">
+            <p>"La automatización de Saidex cambió por completo cómo vivimos. La capacidad de controlar las cerraduras,
+                clima y luces desde mi celular, incluso cuando viajo, me da una tranquilidad invaluable. Un despliegue
+                técnico impecable."</p>
+            <div class="testimonial-author">
+                <strong>— Roberto M.</strong>
+                <small>Propietario Residencial</small>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog / Artículos (SEO Boost) -->
+    <section class="blog-section" id="blog" style="padding: 100px 10%; background: #040a15;">
+        <div class="section-header" data-aos="fade-up">
+            <span class="kicker">Conocimiento Experto</span>
+            <h2>Blog <span class="text-verde">Smart Home</span></h2>
+            <p>Descubre guías, comparativas y beneficios de vivir en un ecosistema verdaderamente inteligente.</p>
+        </div>
+
+        <div class="product-grid" style="padding: 0; margin-top: 50px;">
+            <article class="product-card glass" data-aos="fade-up" data-aos-delay="100" style="text-align: left;">
+                <img src="images/blog_energy_saving.png"
+                    alt="Ahorro Energía"
+                    style="height: 220px; width: 100%; object-fit: cover; margin-bottom: 0; border-radius: 16px 16px 0 0; margin-left:-25px; margin-top:-25px; width: calc(100% + 50px); max-width: none;" loading="lazy">
+                <div style="padding-top: 20px;">
+                    <span
+                        style="color: var(--verde-laser); font-size: 0.85rem; font-weight:700; text-transform:uppercase; letter-spacing:1px; margin-bottom:10px; display:block;">Eficiencia</span>
+                    <h3 style="font-size: 1.3rem;">Cómo ahorrar hasta 30% de energía con domótica</h3>
+                    <p style="margin-bottom: 20px;">Descubre cómo la climatización térmica adaptativa y la
+                        automatización de iluminación inteligente reducen drásticamente el consumo eléctrico de tu
+                        hogar...</p>
+                    <a href="#" class="btn-outline" style="padding: 10px 20px; font-size: 0.9rem;">Leer Artículo</a>
+                </div>
+            </article>
+
+            <article class="product-card glass" data-aos="fade-up" data-aos-delay="200" style="text-align: left;">
+                <img src="images/blog_alexa_google.png"
+                    alt="Alexa vs Google"
+                    style="height: 220px; width: 100%; object-fit: cover; margin-bottom: 0; border-radius: 16px 16px 0 0; margin-left:-25px; margin-top:-25px; width: calc(100% + 50px); max-width: none;" loading="lazy">
+                <div style="padding-top: 20px;">
+                    <span
+                        style="color: var(--verde-laser); font-size: 0.85rem; font-weight:700; text-transform:uppercase; letter-spacing:1px; margin-bottom:10px; display:block;">Comparativa</span>
+                    <h3 style="font-size: 1.3rem;">Alexa vs Google Home: ¿Cuál es el mejor cerebro de control?</h3>
+                    <p style="margin-bottom: 20px;">Un análisis profundo de los pros y contras de los asistentes más
+                        populares del mercado para gestionar un ecosistema residencial completo...</p>
+                    <a href="#" class="btn-outline" style="padding: 10px 20px; font-size: 0.9rem;">Leer Artículo</a>
+                </div>
+            </article>
+
+            <article class="product-card glass" data-aos="fade-up" data-aos-delay="300" style="text-align: left;">
+                <img src="images/blog_automation_guide.png"
+                    alt="10 Formas"
+                    style="height: 220px; width: 100%; object-fit: cover; margin-bottom: 0; border-radius: 16px 16px 0 0; margin-left:-25px; margin-top:-25px; width: calc(100% + 50px); max-width: none;" loading="lazy">
+                <div style="padding-top: 20px;">
+                    <span
+                        style="color: var(--verde-laser); font-size: 0.85rem; font-weight:700; text-transform:uppercase; letter-spacing:1px; margin-bottom:10px; display:block;">Guías</span>
+                    <h3 style="font-size: 1.3rem;">10 maravillosas formas de automatizar tu casa</h3>
+                    <p style="margin-bottom: 20px;">Desde cortinas programables con el alba, hasta rutinas de cine en
+                        casa y simulación de presencia por seguridad. Eleva tu confort...</p>
+                    <a href="#" class="btn-outline" style="padding: 10px 20px; font-size: 0.9rem;">Leer Artículo</a>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq-section" id="faq">
+        <div class="section-header" data-aos="fade-up">
+            <span class="kicker">Dudas Resueltas</span>
+            <h2>Preguntas <span class="text-verde">Frecuentes</span></h2>
+            <p>Todo lo que necesitas saber antes de dar el salto al ecosistema inteligente.</p>
+        </div>
+        <div class="faq-container" data-aos="fade-up">
+            <div class="faq-accordion glass">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>¿Necesito remodelar la casa?</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>No necesariamente. Ofrecemos sistemas inalámbricos de grado profesional que se adaptan a la
+                            infraestructura existente sin obras molestas.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>¿Funciona sin internet?</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Sí, la mayoría de nuestros sistemas procesan de forma local. El internet solo es vital para
+                            control remoto fuera de casa.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>¿Se puede ampliar el sistema?</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Totalmente. Empieza conectando tus luces y agrega cerraduras o automatización de climas
+                            cuando desees.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>¿Cuánto cuesta un diagnóstico?</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>La evaluación inicial para entender tus requisitos es completamente gratuita y sin
+                            compromiso.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section class="contact-form-section" id="agenda">
+        <div class="form-container glass" data-aos="fade-up">
+            <div class="form-text">
+                <h2>Agenda Tu <span class="text-verde">Diagnóstico</span></h2>
+                <p>Nuestros ingenieros analizarán tu caso y diseñarán una propuesta 100% personalizada.</p>
+            </div>
+            <form class="styled-form"
+                onsubmit="event.preventDefault(); alert('¡Solicitud enviada! Pronto nos pondremos en contacto.');">
+                <div class="form-row">
+                    <input type="text" placeholder="Nombre completo" required>
+                    <input type="tel" placeholder="Teléfono" required>
+                </div>
+                <div class="form-row">
+                    <input type="text" placeholder="Ciudad" required>
+                    <select required>
+                        <option value="" disabled selected>Tipo de proyecto...</option>
+                        <option value="residencial">Casa Residencial</option>
+                        <option value="departamento">Departamento</option>
+                        <option value="oficina">Oficina Comercial</option>
+                    </select>
+                </div>
+                <div class="form-row">
+                    <textarea placeholder="Cuéntanos brevemente sobre tu proyecto o qué deseas automatizar..." rows="4"
+                        required></textarea>
+                </div>
+                <button type="submit" class="btn-primary" style="width: 100%; border:none;">Solicitar Asesoría
+                    Gratuita</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- CTA Final (Potenciado) -->
+    <section class="cta-banner" data-aos="fade-up" id="contacto">
+        <h2>Transforma tu casa <br> en un ecosistema <span class="text-verde">inteligente</span></h2>
+        <p>Control total, seguridad absoluta y confort automatizado desde la palma de tu mano.</p>
+
+        <div style="margin-top: 40px; display: flex; gap: 20px; justify-content: center; flex-wrap: wrap;">
+            <a href="https://wa.me/51906681667" target="_blank" class="btn-primary"
+                style="padding: 20px 40px; font-size: 1.2rem;">
+                <i class="fa-brands fa-whatsapp" style="margin-right: 10px;"></i> Solicitar diagnóstico gratuito
+            </a>
+            <a href="#contacto" class="btn-outline"
+                style="padding: 20px 40px; font-size: 1.2rem; background: rgba(0,255,136,0.05);">
+                <i class="fa-regular fa-calendar-check" style="margin-right: 10px;"></i> Agendar Reunión
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer Corporativo / Lead Generation -->
+    <footer id="contacto">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <img class="logo-mark" src="images/logo.png" alt="Saidex 4.0 Logo" style="width: 45px; height: 45px; object-fit: contain;">
+                    <div class="logo-text-content">
+                        <div class="logo-title">SAIDEX <span class="text-verde">4.0</span></div>
+                        <div class="logo-subtitle">Domótica & Automatización Inteligente</div>
+                    </div>
+                </a>
+                <p>Transformamos tu hogar en un ecosistema inteligente.</p>
+            </div>
+
+            <div class="contact-mega">
+                <div class="contact-row">
+                    <div class="icon-circle"><i class="fa-brands fa-whatsapp"></i></div>
+                    <div>
+                        <span>Atención Inmediata 24/7 (Retargeting)</span>
+                        <strong>+51 906 681 667</strong>
+                    </div>
+                </div>
+
+                <div class="contact-row">
+                    <div class="icon-circle"><i class="fa-solid fa-envelope-open-text"></i></div>
+                    <div>
+                        <span>Soporte e Ingeniería</span>
+                        <strong>DomoticayAutomatizacion@Saidex4.0.corp</strong>
+                    </div>
+                </div>
+            </div>
+
+            <div style="text-align: right;">
+                <a href="https://wa.me/51906681667" target="_blank" class="btn-primary"
+                    style="padding: 20px 40px; font-size: 1.2rem;">
+                    <i class="fa-brands fa-whatsapp" style="margin-right: 10px;"></i> Cotizar Proyecto
+                </a>
+            </div>
+        </div>
+
+        <div class="copyright">
+            <div>&copy; 2026 <strong>Saidex 4.0</strong> - Domótica y Automatización Integral.</div>
+        </div>
+    </footer>
+
+    <!-- Chatbot Futurista Saidex 4.0 -->
+    <div class="chatbot-container" id="chatbot-container">
+        <div class="chatbot-header" onclick="toggleChat()">
+            <div class="chatbot-title">
+                <i class="fa-solid fa-robot"></i> Asistente IA 4.0
+            </div>
+            <div class="chatbot-controls">
+                <i class="fa-solid fa-chevron-down" id="chat-toggle-icon"></i>
+            </div>
+        </div>
+        <div class="chatbot-messages" id="chatbot-messages">
+            <div class="chat-message bot">
+                <div class="msg-content">
+                    Hola, soy tu asistente inteligente integrado al ecosistema <strong>Saidex 4.0</strong>. ¿En qué
+                    puedo ayudarte a transformar o automatizar tu recinto hoy?
+                </div>
+            </div>
+        </div>
+        <div class="chatbot-input">
+            <input type="text" id="chat-input" placeholder="Escribe tu consulta aquí..."
+                onkeypress="handleChatEnter(event)">
+            <button onclick="sendMessage()"><i class="fa-solid fa-paper-plane"></i></button>
+        </div>
+    </div>
+
+    <!-- Botones Flotantes (Fila) -->
+    <div class="floating-actions-row">
+        <!-- Chatbot Toggle Button -->
+        <button class="chatbot-toggle-btn" id="chatbot-toggle-btn" onclick="toggleChat()">
+            <i class="fa-solid fa-comment-dots"></i>
+        </button>
+
+        <!-- WhatsApp Flotante -->
+        <a href="https://wa.me/51906681667" target="_blank" class="whatsapp-float">
+            <i class="fa-brands fa-whatsapp"></i>
+        </a>
+
+        <!-- Carrito Flotante -->
+        <div class="cart-float" id="cart-btn">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span class="cart-badge" id="cart-count">0</span>
+        </div>
+    </div>
+
+    <!-- Modal del Carrito -->
+    <div class="cart-overlay" id="cart-modal">
+        <div class="cart-sidebar">
+            <div class="cart-header">
+                <h3>Tu Carrito Smart</h3>
+                <button class="close-cart" id="close-cart"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="cart-items" id="cart-items-container">
+                <!-- Los items del carrito se inyectarán via JS -->
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <span>Total estimado:</span>
+                    <strong id="cart-total-price">$0.00</strong>
+                </div>
+                <!-- Botón de WhatsApp integrado al checkout -->
+                <button class="btn-primary w-100" id="checkout-btn" style="background:#25D366; color:#000;">
+                    <i class="fa-brands fa-whatsapp" style="margin-right:8px;"></i> Comprar vía WhatsApp
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>

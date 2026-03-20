@@ -1,0 +1,35 @@
+/**
+ * Página Servicios - Estilos específicos
+ * Hero y layout para la página independiente de servicios
+ */
+
+.servicios-hero {
+    padding: 160px 10% 80px;
+    background: linear-gradient(135deg, var(--fondo-neutro) 0%, var(--azul-corporativo) 100%);
+    text-align: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.servicios-hero .section-header {
+    margin-bottom: 0;
+}
+
+.servicios-hero .section-header h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+
+.servicios-main {
+    padding: 80px 10% 120px;
+    background: #081324;
+}
+
+/* Enlace activo en nav */
+nav a.active {
+    color: var(--verde-laser);
+}
+
+nav a.active::after {
+    width: 100%;
+}

@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- SEO Básico -->
+    <meta name="description" content="Tienda Smart Home Saidex 4.0. Adquiere dispositivos inteligentes, cámaras, cerraduras e interruptores.">
+    <meta name="keywords" content="tienda domótica, comprar smart home, tienda inteligente, interruptores wifi, cámaras ip">
+    <meta name="author" content="Saidex 4.0">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Tienda Smart Home - Saidex 4.0">
+    <meta property="og:description" content="Kits y dispositivos inteligentes de grado profesional para transformar tu hogar.">
+    <meta property="og:image" content="images/dashboard_domotico.png">
+    
+    <title>Tienda Smart Home | Saidex 4.0</title>
+    
+    <!-- Fonts & Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/v2-overrides.css">
+
+    <style>
+        .store-hero {
+            padding: 160px 10% 80px;
+            text-align: center;
+            background: linear-gradient(180deg, rgba(4,10,21,1) 0%, rgba(3,8,17,1) 100%);
+            border-bottom: 1px solid rgba(0, 255, 136, 0.1);
+            position: relative;
+            overflow: hidden;
+        }
+        .store-hero::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: radial-gradient(circle at 50% 0%, rgba(0,255,136,0.1) 0%, transparent 60%);
+            pointer-events: none;
+        }
+        .store-hero h1 {
+            font-size: 4rem;
+            color: #fff;
+            font-family: var(--font-display);
+            margin-bottom: 20px;
+        }
+        .store-hero p {
+            color: var(--texto-secundario);
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+        @media (max-width: 768px) {
+            .store-hero h1 { font-size: 2.8rem; }
+            .store-hero p { font-size: 1rem; }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header Navegación -->
+    <header id="navbar">
+        <a href="index.html" class="logo">
+            <img class="logo-mark" src="images/logo.png" alt="Saidex 4.0 Logo" style="width: 45px; height: 45px; object-fit: contain;">
+            <div class="logo-text-content">
+                <div class="logo-title">SAIDEX <span class="text-verde">4.0</span></div>
+                <div class="logo-subtitle">Domótica & Automatización Inteligente</div>
+                <div class="logo-slogan">Transformamos tu hogar en un ecosistema inteligente.</div>
+            </div>
+        </a>
+        <div class="menu-toggle" id="menu-toggle"><i class="fa-solid fa-bars"></i></div>
+        <nav>
+            <ul id="nav-menu">
+                <li><a href="index.html#inicio"><i class="fa-solid fa-house"></i> Inicio</a></li>
+                <li><a href="index.html#soluciones"><i class="fa-solid fa-gear"></i> Sistemas</a></li>
+                <li><a href="tienda.html" style="color: var(--verde-laser);"><i class="fa-solid fa-cart-shopping"></i> Tienda</a></li>
+                <li><a href="index.html#proyectos"><i class="fa-solid fa-folder-open"></i> Proyectos</a></li>
+                <li><a href="index.html#integraciones"><i class="fa-solid fa-link"></i> Integraciones</a></li>
+                <li><a href="index.html#blog"><i class="fa-brands fa-blogger-b"></i> Blog</a></li>
+                <li><a href="index.html#contacto"><i class="fa-solid fa-headset"></i> Contacto</a></li>
+            </ul>
+        </nav>
+        <a href="index.html#agenda" class="btn-cta-nav">Cotizar</a>
+    </header>
+
+    <!-- Store Hero Section -->
+    <section class="store-hero">
+        <h1 data-aos="fade-down">Smart Home <span class="text-verde text-glow">Store</span></h1>
+        <p data-aos="fade-up" data-aos-delay="200">Dispositivos certificados de grado profesional para automatizar tu hogar inteligente. Compatibles con Alexa, Google Home y Apple HomeKit.</p>
+    </section>
+
+    <!-- Tienda Smart Home -->
+    <section class="store-section" id="tienda" style="padding-top: 50px;">
+        <div class="product-filters" data-aos="fade-up">
+            <button class="filter-btn active" data-filter="all">Todos</button>
+            <button class="filter-btn" data-filter="iluminacion">Iluminación</button>
+            <button class="filter-btn" data-filter="seguridad">Seguridad</button>
+            <button class="filter-btn" data-filter="control">Controladores</button>
+            <button class="filter-btn" data-filter="sensores">Sensores</button>
+            <button class="filter-btn" data-filter="audio">Audio</button>
+        </div>
+
+        <div class="products-grid">
+            <!-- P1 -->
+            <div class="product-card glass category-iluminacion" data-aos="fade-up" data-aos-delay="100">
+                <div class="product-img">
+                    <img src="images/smart_switch_wifi.png" alt="Interruptor Inteligente" loading="lazy">
+                </div>
+                <div class="product-info">
+                    <span class="product-cat">Iluminación</span>
+                    <h4>Interruptor Táctil Wi-Fi (3 Vías)</h4>
+                    <p>Control por voz y app. Panel de cristal templado anti-rayaduras.</p>
+                    <div class="product-meta">
+                        <span class="price">$45.00</span>
+                        <div class="compatibility"><i class="fa-brands fa-amazon"></i> <i class="fa-brands fa-google"></i></div>
+                    </div>
+                    <button class="btn-primary w-100 add-to-cart" data-id="p1" data-name="Interruptor Táctil Wi-Fi" data-price="45.00">Agregar al Carrito</button>
+                </div>
+            </div>
+
+            <!-- P2 -->
+            <div class="product-card glass category-seguridad" data-aos="fade-up" data-aos-delay="200">
+                <div class="product-img">
+                    <img src="images/smart_camera_4k.png" alt="Cámara IP 360" loading="lazy">
+                </div>
+                <div class="product-info">
+                    <span class="product-cat">Seguridad</span>
+                    <h4>Cámara IP Robotizada 4K</h4>
+                    <p>Visión nocturna a color estelar, detección IA y tracking automático.</p>
+                    <div class="product-meta">
+                        <span class="price">$120.00</span>
+                        <div class="compatibility"><i class="fa-brands fa-amazon"></i> <i class="fa-brands fa-apple"></i></div>
+                    </div>
+                    <button class="btn-primary w-100 add-to-cart" data-id="p2" data-name="Cámara IP Robotizada 4K" data-price="120.00">Agregar al Carrito</button>
+                </div>
+            </div>
+
+            <!-- P3 -->
+            <div class="product-card glass category-control" data-aos="fade-up" data-aos-delay="300">
+                <div class="product-img">
+                    <img src="images/smart_hub_zigbee.png" alt="Hub Domótico" loading="lazy">
+                </div>
+                <div class="product-info">
+                    <span class="product-cat">Controladores</span>
+                    <h4>Hub Central Zigbee 3.0 Pro</h4>
+                    <p>El cerebro de tu casa. Soporta integración local de hasta 128 dispositivos concurrentes.</p>
+                    <div class="product-meta">
+                        <span class="price">$85.00</span>
+                        <div class="compatibility"><i class="fa-solid fa-house-signal"></i></div>
+                    </div>
+                    <button class="btn-primary w-100 add-to-cart" data-id="p3" data-name="Hub Central Zigbee 3.0" data-price="85.00">Agregar al Carrito</button>
+                </div>
+            </div>
+            
+            <!-- P4 -->
+            <div class="product-card glass category-seguridad" data-aos="fade-up" data-aos-delay="400">
+                <div class="product-img">
+                    <img src="images/smart_lock_biometric.png" alt="Cerradura Smart" loading="lazy">
+                </div>
+                <div class="product-info">
+                    <span class="product-cat">Seguridad</span>
+                    <h4>Cerradura Biométrica Facial</h4>
+                    <p>Reconocimiento 3D, huella dactilar, PIN, App móvil y llave de respaldo indetectable.</p>
+                    <div class="product-meta">
+                        <span class="price">$250.00</span>
+                        <div class="compatibility"><i class="fa-brands fa-google"></i></div>
+                    </div>
+                    <button class="btn-primary w-100 add-to-cart" data-id="p4" data-name="Cerradura Biométrica Facial" data-price="250.00">Agregar al Carrito</button>
+                </div>
+            </div>
+
+            <!-- P5 -->
+            <div class="product-card glass category-iluminacion" data-aos="fade-up" data-aos-delay="500">
+                <div class="product-img">
+                    <img src="images/foco_rgb.png" alt="Foco RGB" loading="lazy">
+                </div>
+                <div class="product-info">
+                    <span class="product-cat">Iluminación</span>
+                    <h4>Foco Inteligente RGBW 15W</h4>
+                    <p>16 millones de colores. Sincronización con música y ciclo circadiano natural.</p>
+                    <div class="product-meta">
+                        <span class="price">$22.00</span>
+                        <div class="compatibility"><i class="fa-brands fa-amazon"></i> <i class="fa-brands fa-apple"></i></div>
+                    </div>
+                    <button class="btn-primary w-100 add-to-cart" data-id="p5" data-name="Foco RGBW 15W" data-price="22.00">Agregar al Carrito</button>
+                </div>
+            </div>
+
+            <!-- P6 -->
+            <div class="product-card glass category-sensores" data-aos="fade-up" data-aos-delay="600">
+                <div class="product-img">
+                    <img src="images/sensor_presencia.png" alt="Sensor Presencia" loading="lazy">
+                </div>
+                <div class="product-info">
+                    <span class="product-cat">Sensores</span>
+                    <h4>Sensor de Presencia Milimétrico</h4>
+                    <p>Detecta incluso la respiración. Evita que las luces se apaguen cuando estás inmóvil leyendo.</p>
+                    <div class="product-meta">
+                        <span class="price">$65.00</span>
+                        <div class="compatibility"><i class="fa-solid fa-house-signal"></i></div>
+                    </div>
+                    <button class="btn-primary w-100 add-to-cart" data-id="p6" data-name="Sensor Presencia mmWave" data-price="65.00">Agregar al Carrito</button>
+                </div>
+            </div>
+
+            <!-- P7 -->
+            <div class="product-card glass category-audio" data-aos="fade-up" data-aos-delay="700">
+                <div class="product-img">
+                    <img src="images/altavoz_inteligente.png" alt="Bocina Inteligente" loading="lazy">
+                </div>
+                <div class="product-info">
+                    <span class="product-cat">Audio</span>
+                    <h4>Altavoz Inteligente Hi-Res</h4>
+                    <p>Sonido envolvente 360°, bajo profundo y asistente virtual integrado nativamente.</p>
+                    <div class="product-meta">
+                        <span class="price">$145.00</span>
+                        <div class="compatibility"><i class="fa-brands fa-amazon"></i> <i class="fa-brands fa-google"></i></div>
+                    </div>
+                    <button class="btn-primary w-100 add-to-cart" data-id="p7" data-name="Altavoz Hi-Res 360" data-price="145.00">Agregar al Carrito</button>
+                </div>
+            </div>
+
+            <!-- P8 -->
+            <div class="product-card glass category-sensores" data-aos="fade-up" data-aos-delay="800">
+                <div class="product-img">
+                    <img src="images/sensor_puerta.png" alt="Sensor Puerta" loading="lazy">
+                </div>
+                <div class="product-info">
+                    <span class="product-cat">Sensores</span>
+                    <h4>Sensor de Apertura Magnético</h4>
+                    <p>Notificaciones push al abrir puertas o ventanas. Diseño minimalista e invisible.</p>
+                    <div class="product-meta">
+                        <span class="price">$18.00</span>
+                        <div class="compatibility"><i class="fa-brands fa-google"></i></div>
+                    </div>
+                    <button class="btn-primary w-100 add-to-cart" data-id="p8" data-name="Sensor Aperatura Magnético" data-price="18.00">Agregar al Carrito</button>
+                </div>
+            </div>
+
+            <!-- P9 -->
+            <div class="product-card glass category-control" data-aos="fade-up" data-aos-delay="900">
+                <div class="product-img">
+                    <img src="images/panel_tactil.png" alt="Pantalla Control" loading="lazy">
+                </div>
+                <div class="product-info">
+                    <span class="product-cat">Controladores</span>
+                    <h4>Panel Táctil de Pared 8"</h4>
+                    <p>Dashboard central para gestionar climas, cámaras y música desde la pared de tu sala.</p>
+                    <div class="product-meta">
+                        <span class="price">$320.00</span>
+                        <div class="compatibility"><i class="fa-brands fa-amazon"></i> <i class="fa-solid fa-house-signal"></i></div>
+                    </div>
+                    <button class="btn-primary w-100 add-to-cart" data-id="p9" data-name="Panel Táctil 8\" data-price="320.00">Agregar al Carrito</button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Kits Inteligentes -->
+    <section class="kits-section" id="kits">
+        <div class="section-header" data-aos="fade-up">
+            <span class="kicker">Combos Recomendados</span>
+            <h2>Kits <span class="text-verde">Inteligentes</span> Pro</h2>
+            <p>Empieza tu transformación digital con paquetes completos preconfigurados.</p>
+        </div>
+        
+        <div class="kits-container">
+            <div class="kit-card glass" data-aos="fade-right">
+                <div class="kit-header">
+                    <h3>Kit Básico Domótica</h3>
+                    <div class="kit-price">$190.00</div>
+                </div>
+                <ul class="kit-contents">
+                    <li><i class="fa-solid fa-check text-verde"></i> 2 x Interruptores Táctiles Wi-Fi</li>
+                    <li><i class="fa-solid fa-check text-verde"></i> 1 x Asistente de Voz Compatible</li>
+                    <li><i class="fa-solid fa-check text-verde"></i> 1 x Foco Inteligente RGB</li>
+                    <li><i class="fa-solid fa-check text-verde"></i> Guía de instalación remota</li>
+                </ul>
+                <button class="btn-outline w-100 add-to-cart" style="border-color:var(--verde-laser); color:var(--verde-laser);" data-id="k1" data-name="Kit Básico Domótica" data-price="190.00">
+                    Añadir Kit Básico
+                </button>
+            </div>
+            
+            <div class="kit-card highlighted" data-aos="fade-left">
+                <div class="badge-pop">Más Popular</div>
+                <div class="kit-header">
+                    <h3>Kit Seguridad Total 360</h3>
+                    <div class="kit-price">$450.00</div>
+                </div>
+                <ul class="kit-contents">
+                    <li><i class="fa-solid fa-check text-verde"></i> 2 x Cámaras IP 4K Exteriores</li>
+                    <li><i class="fa-solid fa-check text-verde"></i> 1 x Cerradura Biométrica Avanzada</li>
+                    <li><i class="fa-solid fa-check text-verde"></i> 3 x Sensores de Puerta/Ventana</li>
+                    <li><i class="fa-solid fa-check text-verde"></i> Integración a Nube Privada Segura</li>
+                </ul>
+                <button class="btn-primary w-100 add-to-cart" data-id="k2" data-name="Kit Seguridad Total 360" data-price="450.00">
+                    Añadir Kit Seguridad
+                </button>
+            </div>
+            
+            <div class="kit-card glass" data-aos="fade-left">
+                <div class="kit-header">
+                    <h3>Kit Gamer / Cine en Casa</h3>
+                    <div class="kit-price">$380.00</div>
+                </div>
+                <ul class="kit-contents">
+                    <li><i class="fa-solid fa-check text-verde"></i> 4 x Tiras LED Sincronizables (TV)</li>
+                    <li><i class="fa-solid fa-check text-verde"></i> 1 x Altavoz Inteligente Hi-Res</li>
+                    <li><i class="fa-solid fa-check text-verde"></i> 2 x Enchufes Inteligentes Tiras Múltiples</li>
+                    <li><i class="fa-solid fa-check text-verde"></i> Motor de Cortina Automática</li>
+                </ul>
+                <button class="btn-outline w-100 add-to-cart" style="border-color:var(--verde-laser); color:var(--verde-laser);" data-id="k3" data-name="Kit Gamer Cine" data-price="380.00">
+                    Añadir Kit Gamer
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">
+                    <img class="logo-mark" src="images/logo.png" alt="Saidex 4.0 Logo" style="width: 45px; height: 45px; object-fit: contain;">
+                    <div class="logo-text-content">
+                        <div class="logo-title">SAIDEX <span class="text-verde">4.0</span></div>
+                        <div class="logo-subtitle">Domótica & Automatización Inteligente</div>
+                    </div>
+                </a>
+                <p>Transformamos tu hogar en un ecosistema inteligente.</p>
+            </div>
+            
+            <div class="contact-mega">
+                <div class="contact-row">
+                    <div class="icon-circle"><i class="fa-brands fa-whatsapp"></i></div>
+                    <div>
+                        <span>Soporte Ventas Tienda</span>
+                        <strong>+51 906 681 667</strong>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="text-align: right;">
+                <a href="https://wa.me/51906681667" target="_blank" class="btn-primary" style="padding: 15px 30px; font-size: 1.1rem;">
+                    <i class="fa-brands fa-whatsapp" style="margin-right: 10px;"></i> Contactar Ventas
+                </a>
+            </div>
+        </div>
+        <div class="copyright">
+            <div>&copy; 2026 <strong>Saidex 4.0</strong> - Domótica y Automatización Integral.</div>
+        </div>
+    </footer>
+
+    <!-- Botones Flotantes (Fila) -->
+    <div class="floating-actions-row">
+        <!-- Chatbot Toggle Button -->
+        <button class="chatbot-toggle-btn" id="chatbot-toggle-btn" onclick="toggleChat()">
+            <i class="fa-solid fa-comment-dots"></i>
+        </button>
+
+        <!-- WhatsApp Flotante -->
+        <a href="https://wa.me/51906681667" target="_blank" class="whatsapp-float">
+            <i class="fa-brands fa-whatsapp"></i>
+        </a>
+
+        <!-- Carrito Flotante -->
+        <div class="cart-float" id="cart-btn">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span class="cart-badge" id="cart-count">0</span>
+        </div>
+    </div>
+
+    <!-- Modal del Carrito -->
+    <div class="cart-overlay" id="cart-modal">
+        <div class="cart-sidebar">
+            <div class="cart-header">
+                <h3>Tu Carrito Smart</h3>
+                <button class="close-cart" id="close-cart"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="cart-items" id="cart-items-container">
+                <!-- Items Inyectados via JS -->
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <span>Total estimado:</span>
+                    <strong id="cart-total-price">$0.00</strong>
+                </div>
+                <button class="btn-primary w-100" id="checkout-btn" style="background:#25D366; color:#000;">
+                    <i class="fa-brands fa-whatsapp" style="margin-right:8px;"></i> Comprar vía WhatsApp
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/main.js"></script>
+
+</body>
+</html>

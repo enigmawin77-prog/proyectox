@@ -1,0 +1,26 @@
+/**
+ * Teaser de Servicios - Enlace a página servicios (index.html)
+ */
+
+.servicios-teaser {
+    padding: 80px 10%;
+    background: #081324;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    text-align: center;
+}
+
+.servicios-teaser-inner {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.servicios-teaser h2 {
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+}
+
+.servicios-teaser p {
+    color: var(--texto-secundario);
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+}

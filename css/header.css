@@ -1,0 +1,97 @@
+/**
+ * Header / Navbar
+ */
+
+header {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    padding: 25px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: var(--transicion-suave);
+}
+
+header.scrolled {
+    background: rgba(10, 25, 47, 0.95);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    padding: 15px 5%;
+    border-bottom: 1px solid rgba(0, 255, 136, 0.2);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.5);
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 900;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-family: var(--font-display);
+    text-decoration: none;
+    color: #fff;
+}
+
+.logo i {
+    font-size: 32px;
+    color: var(--verde-laser);
+}
+
+nav ul {
+    display: flex;
+    gap: 40px;
+    list-style: none;
+}
+
+nav a {
+    color: var(--texto-principal);
+    text-decoration: none;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    font-weight: 500;
+    transition: color 0.3s, transform 0.3s;
+    position: relative;
+}
+
+nav a::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 0%;
+    height: 2px;
+    background: var(--verde-laser);
+    transition: width 0.3s ease;
+}
+
+nav a:hover {
+    color: var(--verde-laser);
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+.btn-cta-nav {
+    background: rgba(0, 255, 136, 0.1);
+    color: var(--verde-laser);
+    border: 1px solid var(--verde-laser);
+    padding: 10px 24px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-family: var(--font-display);
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 12px;
+    letter-spacing: 1px;
+    transition: var(--transicion-suave);
+}
+
+.btn-cta-nav:hover {
+    background: var(--verde-laser);
+    color: var(--azul-corporativo);
+    box-shadow: 0 0 15px rgba(0, 255, 136, 0.4);
+}

@@ -1,0 +1,242 @@
+/**
+ * Secciones: Títulos, Features, Authority
+ */
+
+/* Títulos de Sección */
+.section-header {
+    text-align: center;
+    margin-bottom: 70px;
+}
+
+.section-header .kicker {
+    color: var(--verde-laser);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: 0.9rem;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.section-header h2 {
+    font-size: 3rem;
+    line-height: 1.2;
+}
+
+.section-header p {
+    color: var(--texto-secundario);
+    font-size: 1.15rem;
+    max-width: 700px;
+    margin: 20px auto 0;
+    line-height: 1.8;
+}
+
+/* Features (ADN Corporativo) */
+.features {
+    padding: 120px 10%;
+    position: relative;
+}
+
+.grid-features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 40px;
+}
+
+.feature-card {
+    padding: 50px 40px;
+    transition: var(--transicion-suave);
+    text-align: left;
+    position: relative;
+    overflow: hidden;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    border-left: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.feature-card::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(0, 255, 136, 0.05) 0%, transparent 70%);
+    opacity: 0;
+    transition: opacity 0.5s;
+    pointer-events: none;
+}
+
+.feature-card:hover {
+    transform: translateY(-15px);
+    border-color: rgba(0, 255, 136, 0.3);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+.feature-card:hover::before {
+    opacity: 1;
+}
+
+.feature-icon-wrap {
+    width: 70px;
+    height: 70px;
+    border-radius: 14px;
+    background: rgba(0, 255, 136, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 30px;
+    border: 1px solid rgba(0, 255, 136, 0.2);
+    transition: var(--transicion-suave);
+}
+
+.feature-card:hover .feature-icon-wrap {
+    background: var(--verde-laser);
+    box-shadow: 0 0 20px rgba(0, 255, 136, 0.4);
+}
+
+.feature-icon {
+    font-size: 2rem;
+    color: var(--verde-laser);
+    transition: var(--transicion-suave);
+}
+
+.feature-card:hover .feature-icon {
+    color: var(--azul-corporativo);
+}
+
+.feature-card h3 {
+    margin-bottom: 15px;
+    font-size: 1.6rem;
+    letter-spacing: -0.5px;
+}
+
+.feature-card p {
+    color: var(--texto-secundario);
+    font-size: 1.05rem;
+    line-height: 1.7;
+}
+
+/* Authority (Ingeniería Consultiva) */
+.authority {
+    padding: 120px 10%;
+    background: #081324;
+    display: flex;
+    align-items: center;
+    gap: 80px;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.authority-image {
+    flex: 1;
+    position: relative;
+}
+
+.image-wrapper {
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.6);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    position: relative;
+}
+
+.image-wrapper img {
+    width: 100%;
+    display: block;
+    transition: transform 1.2s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.image-wrapper:hover img {
+    transform: scale(1.08);
+}
+
+.floating-badge {
+    position: absolute;
+    bottom: -30px;
+    right: -30px;
+    background: var(--azul-claro);
+    padding: 25px 35px;
+    border-radius: 16px;
+    border: 1px solid rgba(0, 255, 136, 0.3);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+    animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-15px); }
+}
+
+.floating-badge .numb {
+    font-size: 2.5rem;
+    font-weight: 900;
+    color: var(--verde-laser);
+    font-family: var(--font-display);
+    line-height: 1;
+}
+
+.floating-badge .text {
+    color: var(--texto-secundario);
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-top: 5px;
+}
+
+.authority-text {
+    flex: 1;
+}
+
+.authority-text h2 {
+    font-size: 3.2rem;
+    margin-bottom: 25px;
+    line-height: 1.1;
+}
+
+.authority-text > p {
+    color: var(--texto-secundario);
+    font-size: 1.2rem;
+    line-height: 1.8;
+    margin-bottom: 40px;
+}
+
+.auth-list {
+    list-style: none;
+}
+
+.auth-list li {
+    margin-bottom: 30px;
+    display: flex;
+    align-items: flex-start;
+    gap: 25px;
+    background: rgba(17, 34, 64, 0.3);
+    padding: 25px;
+    border-radius: 12px;
+    border-left: 3px solid transparent;
+    transition: var(--transicion-suave);
+}
+
+.auth-list li:hover {
+    border-left-color: var(--verde-laser);
+    background: rgba(17, 34, 64, 0.6);
+    transform: translateX(10px);
+}
+
+.auth-list i {
+    color: var(--verde-laser);
+    font-size: 1.8rem;
+}
+
+.auth-list strong {
+    font-size: 1.3rem;
+    font-family: var(--font-display);
+    color: #fff;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.auth-list p {
+    color: var(--texto-secundario);
+    font-size: 1rem;
+    line-height: 1.6;
+}

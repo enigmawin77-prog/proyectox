@@ -1,0 +1,15 @@
+/**
+ * Variables globales - Saidex 4.0
+ */
+
+:root {
+    --azul-corporativo: #0a192f;
+    --azul-claro: #112240;
+    --verde-laser: #00c3ff;
+    --fondo-neutro: #0f172a;
+    --texto-principal: #e2e8f0;
+    --texto-secundario: #94a3b8;
+    --font-display: 'Montserrat', sans-serif;
+    --font-body: 'Roboto', sans-serif;
+    --transicion-suave: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}

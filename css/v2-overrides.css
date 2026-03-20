@@ -1,0 +1,33 @@
+/* v2-overrides: ajustes de fiabilidad + fondos consistentes (sin depender de assets locales) */
+
+/* Selección corregida (por si alguna hoja usa :::selection) */
+::selection {
+    background: var(--verde-laser);
+    color: #000;
+}
+
+/* Logotipo inline (para reemplazar imágenes locales faltantes) */
+.logo-mark {
+    width: 60px;
+    height: 60px;
+    flex-shrink: 0;
+    filter: drop-shadow(0 0 8px rgba(0, 255, 136, 0.25));
+}
+
+/* Reemplazos de fondos que apuntaban a imágenes locales no incluidas en el proyecto */
+.hero::before {
+    background: url('../images/dashboard_domotico.png') center/cover no-repeat !important;
+    opacity: 0.25 !important;
+    mix-blend-mode: luminosity !important;
+}
+
+.tech-blueprint-wrapper::before {
+    background: url('../images/penthouse_minimalista.png') repeat !important;
+    background-size: 900px !important;
+    opacity: 0.18 !important;
+}
+
+.simulator-section {
+    background: url('../images/home_theater.png') center/cover no-repeat !important;
+}
+
